@@ -159,7 +159,7 @@ Perhitungan pada aplikasi mengikuti 8 langkah baku metode Simple Additive Weight
 - **Natural Language Parsing**: Ekstraksi nama smartphone dari pesan percakapan bebas (contoh: *"Bantu pilihkan Oppo A77s, Realme C55, atau Samsung Galaxy A54"*).
 - **Web Grounding via Tavily Search**: Pencarian cerdas spesifikasi terkini di web untuk model-model smartphone yang belum terdaftar di database.
 - **Interactive Spec Cards**: Kartu spesifikasi interaktif di dalam chat di mana pengguna dapat mengedit angka spesifikasi sebelum perhitungan dijalankan.
-- **Multi-Provider AI Fallback**: Mendukung integrasi provider AI fleksibel melalui format OpenAI-compatible (Groq, OpenRouter, DeepSeek, dsb.) dan Google Gemini API.
+- **Multi-Provider AI Fallback**: Mendukung integrasi provider AI fleksibel melalui format OpenAI-compatible (Groq, OpenRouter dsb.) dan Google Gemini API.
 - **Scientific KaTeX Rendering**: Menampilkan penjelasan matematis dan formula formula ilmiah ($\Sigma$, pecahan normalisasi, skor preferensi) menggunakan engine KaTeX.
 - **Riwayat Obrolan Persisten**: Percakapan tidak hilang saat berpindah halaman atau me-refresh browser. Dilengkapi panel drawer riwayat untuk membuka obrolan lama atau memulai obrolan baru.
 - **Sinkronisasi Otomatis ke Halaman Detail**: Mengklik tombol *"Buka Detail Langkah SAW"* dari chat akan langsung mengarahkan ke halaman perhitungan dengan HANYA smartphone percakapan yang tercentang.
@@ -248,7 +248,7 @@ sesuaidompet/
 
 ### 1. Kloning Repositori
 ```bash
-git clone https://github.com/username/sesuaidompet.git
+git clone https://github.com/Anang-Programmer/sesuaidompet.git
 cd sesuaidompet
 ```
 
